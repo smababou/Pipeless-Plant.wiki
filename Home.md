@@ -13,7 +13,7 @@ Some parts might be skipped (e.g. C++ styles).
 ***
 
 
-* [Git GUI Tools](https://github.com/smababou/guidelines-instructions/wiki/Git_gui_tools)
+* [Git GUI Tools](https://github.com/smababou/Pipeless-Plant/wiki/Git_gui_tools)
 
 
 To be done:
